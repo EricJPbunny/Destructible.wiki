@@ -1,1 +1,1 @@
-Get back to the main page: 
+Get back to the main page: [Main Page](https://github.com/EricJPbunny/Destructible/wiki/Main-Page)
