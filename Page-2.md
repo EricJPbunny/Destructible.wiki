@@ -1,1 +1,1 @@
-Image: ![](https://www.google.es/search?q=yukihira+souma&safe=off&tbm=isch&source=iu&ictx=1&fir=MLzJquWB1NvJTM%253A%252Ckd3ybLuOaZSwqM%252C_&usg=__2emZQs7SZky2_zQUZY10TO1JJUk%3D&sa=X&ved=0ahUKEwiG1MzBgarZAhUD6xQKHWc9B9IQ9QEISTAH#imgrc=Trveqh1xox4vfM:)
+![Image](https://vignette.wikia.nocookie.net/shokugekinosoma/images/c/cc/Souma_Yukihira_Manga_HD.png/revision/latest/scale-to-width-down/300?cb=20150527112717&path-prefix=es)
